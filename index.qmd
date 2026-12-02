@@ -16,7 +16,7 @@ about:
 
 This SCORE Network workshop will generate guidelines/best practices for educational training in sports analytics and for building robust pipelines between academia and industry. The workshop will engage leading experts from industry and academia to draft national guidelines around sports analytics in higher education. The in-person event, from Friday midday to Saturday midday, will be held in Charlotte, NC on the campus of UNC Charlotte. With the rapid growth of this dynamic field and with new academic programs being developed, this is an auspicious time for this workshop.
 
-#### Organizers: Nick Clark, Rebecca Nugent, Michael Schuckers
+#### Organizers: Nick Clark (U of St. Thomas), Rebecca Nugent (Carnegie Mellon), Michael Schuckers (UNC Charlotte)
 
 ### Housing: Information will be available soon.
 
@@ -28,9 +28,9 @@ Pre-Workshop materials and readings for attendees
 
 Opening:
 
-11:30a: Motivation, Framing of the Day, Goals, etc
+11:30a: Opening Remarks, Motivation, Framing of the Day, Goals, etc
 
-Noon : SCORE Project Update: Nick, Ivan, Rochelle\
+Noon : SCORE Project Update: Nick Clark, Ivan Ramler, Rochelle Trachtenberg\
 (interactive, not having talks for 90 min)
 
 - Modules
@@ -65,7 +65,7 @@ Overview - Short talks by leading educators with three slides each
 
 - Sports expertise vs technical expertise
 
-- AI
+- Artifial Intelligence
 
 - Technical classes vs project/communication classes
 
@@ -91,9 +91,9 @@ Possible evening poster session with students (with wine/beer) about experience
 
 Specifics of the classroom
 
-- Teaching report: Ron, Amanda, Scott
+- Teaching Survey report: Ron Yurko, Amanda Glazer
 
-- Report from Tim Chartier and Felesia Stukes (https://sites.google.com/view/sportsanalyticscurriculum/schedule)
+- Report from Tim Chartier (https://sites.google.com/view/sportsanalyticscurriculum/schedule)
 
 - SCORE Network
 
